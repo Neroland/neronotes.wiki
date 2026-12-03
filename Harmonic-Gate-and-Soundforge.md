@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neronotes/harmonic-gate-and-soundforge/>
+
 # The Harmonic Gate and the Soundforge
 
 The **Soundforge** is NeroNotes' composing dimension: a small, quiet, starlit platform floating in

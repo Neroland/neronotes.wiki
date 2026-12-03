@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neronotes/privacy-and-your-data/>
+
 # Privacy and your data
 
 NeroNotes stores player-authored content — compositions, disk and library attribution, channel

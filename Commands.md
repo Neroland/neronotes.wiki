@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neronotes/commands/>
+
 # Commands
 
 Every NeroNotes command lives under the `/neronotes` root. None of them are needed for normal

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neronotes/resonant-blocks-and-resonators/>
+
 # Resonant Blocks and Resonators
 
 NeroNotes' first in-world instruments: seven **Resonant Blocks** — matte-black blocks each tuned

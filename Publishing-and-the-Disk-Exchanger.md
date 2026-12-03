@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neronotes/publishing-and-the-disk-exchanger/>
+
 # Publishing and the Disk Exchanger
 
 Once a composition is pressed onto a [Resonant Disk](Sequencer-and-Disk-Press.md), you can share it

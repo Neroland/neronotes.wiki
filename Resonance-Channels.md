@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neronotes/resonance-channels/>
+
 # Resonance channels
 
 The **resonance signal** is how NeroNotes carries music around a base: emitters broadcast note and

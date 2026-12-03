@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neronotes/companion-link-module/>
+
 # Companion link module (NeroLink)
 
 NeroNotes registers a module with Neroland Core's **link API**, the shared surface the **NeroLink**

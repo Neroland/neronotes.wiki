@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neronotes/integrations-and-threshold-events/>
+
 # Integrations and threshold events
 
 NeroNotes requires only **Neroland Core**. Every other pairing is optional and feature-detected at
